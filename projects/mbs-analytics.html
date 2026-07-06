@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MBS Analytics Case Study | Stanislav Mykhailytskyi</title>
+  <meta name="description" content="MBS Analytics Tool case study: Python desktop and CLI application for Bloomberg-style Excel/CSV normalization, MBS charts, rich/cheap scans, and report automation.">
+  <link rel="canonical" href="https://roninxdark.github.io/portfolio/projects/mbs-analytics.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="MBS Analytics & Reporting Tool Case Study">
+  <meta property="og:description" content="Python desktop application that turns Bloomberg-style MBS exports into charts, metrics, rankings, and analyst-ready reports.">
+  <meta property="og:url" content="https://roninxdark.github.io/portfolio/projects/mbs-analytics.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareSourceCode",
+    "name": "MBS Analytics & Reporting Tool",
+    "codeRepository": "https://github.com/RoninXDark/MBS-Analytics-Tool",
+    "programmingLanguage": "Python",
+    "applicationCategory": "FinanceApplication",
+    "description": "Python desktop and CLI tool for Mortgage-Backed Securities analytics, Bloomberg-style Excel/CSV normalization, rich/cheap scans, and report automation.",
+    "author": {
+      "@type": "Person",
+      "name": "Stanislav Mykhailytskyi",
+      "url": "https://roninxdark.github.io/portfolio/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="../" aria-label="Back to portfolio home">
+        <span class="brand-mark">SM</span>
+        <span class="brand-text">Stanislav Mykhailytskyi</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" data-nav-links>
+        <a href="../#work">Work</a>
+        <a href="../#about">About</a>
+        <a href="../#stack">Stack</a>
+        <a href="../#proof">Proof</a>
+        <a href="../#contact">Contact</a>
+        <a class="nav-cta" href="https://www.upwork.com/freelancers/~01a8f8f46065f65706" target="_blank" rel="noreferrer">Hire on Upwork</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <a class="breadcrumb" href="../#work">Back to selected work</a>
+        <p class="section-kicker">Financial analytics / desktop application</p>
+        <h1>MBS Analytics & Reporting Tool</h1>
+        <p>
+          A Python desktop application that turns Bloomberg-style MBS exports into charts, financial metrics, ranking workflows, and analyst-ready reports.
+        </p>
+        <dl class="project-meta">
+          <div><dt>Role</dt><dd>Python desktop and CLI build</dd></div>
+          <div><dt>Users</dt><dd>Mortgage and fixed-income analysts</dd></div>
+          <div><dt>Stack</dt><dd>Python, pandas, Tkinter</dd></div>
+          <div><dt>Repo</dt><dd><a href="https://github.com/RoninXDark/MBS-Analytics-Tool" target="_blank" rel="noreferrer">GitHub</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container case-page-grid">
+        <aside class="case-visual mbs-visual" aria-label="MBS analytics workflow diagram">
+          <div class="table-sketch">
+            <span>Excel export</span>
+            <span>Date headers</span>
+            <span>32nds prices</span>
+            <span>Payups</span>
+            <span>Residuals</span>
+            <span>Ranks</span>
+          </div>
+          <div class="chart-sketch">
+            <i style="height: 38%"></i>
+            <i style="height: 64%"></i>
+            <i style="height: 48%"></i>
+            <i style="height: 78%"></i>
+            <i style="height: 66%"></i>
+          </div>
+        </aside>
+
+        <article class="page-card">
+          <h2>Context</h2>
+          <p>
+            Mortgage-Backed Securities analysis often begins with large Bloomberg-style workbooks. Useful fields can be spread across many columns, date headers, price formats, and story labels.
+          </p>
+
+          <h2>Problem</h2>
+          <p>
+            Manual workbook cleanup and chart preparation is slow and hard to repeat. Analysts need a workflow that can ingest messy files, normalize fields, calculate metrics, and package review-ready outputs.
+          </p>
+
+          <h2>What I Built</h2>
+          <ul class="feature-list">
+            <li>Excel/CSV ingestion for canonical long format and Bloomberg-style wide exports.</li>
+            <li>Automatic date-header detection and MBS 32nds price parsing.</li>
+            <li>Payup, Z-score, spread, residual, and rich/cheap analysis workflows.</li>
+            <li>Tkinter desktop GUI for analyst workflows plus CLI commands for repeatable runs.</li>
+            <li>Excel report generation with chart links, workbook outputs, and regression tests.</li>
+          </ul>
+
+          <h2>Architecture / Workflow</h2>
+          <ol class="workflow-list">
+            <li>Read Bloomberg-style Excel/CSV workbook.</li>
+            <li>Detect dates, story labels, coupons, vintages, and price formats.</li>
+            <li>Normalize rows into analysis-ready data.</li>
+            <li>Calculate metrics and rank securities for review.</li>
+            <li>Generate charts and Excel report packages.</li>
+          </ol>
+
+          <h2>Constraints and Decisions</h2>
+          <p>
+            The tool is designed for desktop delivery because analysts may prefer a local workflow around private workbooks. Generated outputs, logs, and large analyst files are excluded from Git.
+          </p>
+
+          <h2>Links</h2>
+          <p><a href="https://github.com/RoninXDark/MBS-Analytics-Tool" target="_blank" rel="noreferrer">View MBS Analytics Tool on GitHub</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Stanislav Mykhailytskyi. Python Data Automation & AI Developer.</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DemandPilot Case Study | Stanislav Mykhailytskyi</title>
+  <meta name="description" content="DemandPilot case study: AI-powered inventory control system for sales forecasting, scenario planning, supplier readiness, and draft purchase orders.">
+  <link rel="canonical" href="https://roninxdark.github.io/portfolio/projects/demandpilot.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="DemandPilot Case Study">
+  <meta property="og:description" content="Inventory control system that turns sales history into forecasts, scenarios, supplier signals, and draft purchase orders.">
+  <meta property="og:url" content="https://roninxdark.github.io/portfolio/projects/demandpilot.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareSourceCode",
+    "name": "DemandPilot",
+    "codeRepository": "https://github.com/RoninXDark/demandpilot",
+    "programmingLanguage": ["Python", "TypeScript"],
+    "applicationCategory": "BusinessApplication",
+    "description": "AI-powered inventory control tower with forecasting, scenario comparison, supplier network, dataset lifecycle, and draft purchase order workflow.",
+    "author": {
+      "@type": "Person",
+      "name": "Stanislav Mykhailytskyi",
+      "url": "https://roninxdark.github.io/portfolio/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="../" aria-label="Back to portfolio home">
+        <span class="brand-mark">SM</span>
+        <span class="brand-text">Stanislav Mykhailytskyi</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" data-nav-links>
+        <a href="../#work">Work</a>
+        <a href="../#about">About</a>
+        <a href="../#stack">Stack</a>
+        <a href="../#proof">Proof</a>
+        <a href="../#contact">Contact</a>
+        <a class="nav-cta" href="https://www.upwork.com/freelancers/~01a8f8f46065f65706" target="_blank" rel="noreferrer">Hire on Upwork</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <a class="breadcrumb" href="../#work">Back to selected work</a>
+        <p class="section-kicker">AI-powered inventory control / operations product</p>
+        <h1>DemandPilot</h1>
+        <p>
+          An inventory control system that turns sales history into forecasts, scenarios, supplier readiness signals, and draft purchase orders.
+        </p>
+        <dl class="project-meta">
+          <div><dt>Role</dt><dd>Full-stack product build</dd></div>
+          <div><dt>Users</dt><dd>Demand planners and warehouse teams</dd></div>
+          <div><dt>Stack</dt><dd>Python, FastAPI, React, TypeScript</dd></div>
+          <div><dt>Repo</dt><dd><a href="https://github.com/RoninXDark/demandpilot" target="_blank" rel="noreferrer">GitHub</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container case-page-grid">
+        <aside class="case-visual demand-visual" aria-label="DemandPilot workflow diagram">
+          <div class="visual-header">
+            <span>DemandPilot</span>
+            <span>Workflow</span>
+          </div>
+          <div class="pipeline-row">
+            <div>Sales data</div>
+            <div>Forecast</div>
+            <div>Scenario</div>
+            <div>Draft PO</div>
+          </div>
+          <div class="action-panel">
+            <span>Action queue</span>
+            <strong>Turn forecast risk into a recommended next action.</strong>
+            <p>Designed to put urgent decisions before raw charts.</p>
+          </div>
+        </aside>
+
+        <article class="page-card">
+          <h2>Context</h2>
+          <p>
+            Demand planning is usually split across sales exports, stock tables, supplier notes, and manual spreadsheet formulas. The product idea was to make the first screen useful for daily operations: what needs attention now, why it matters, and what action can be drafted.
+          </p>
+
+          <h2>Problem</h2>
+          <p>
+            Forecasts are useful, but planners need decisions. A system that only shows predicted demand still leaves the user to translate numbers into reorder timing, stockout risk, supplier constraints, and purchase order quantities.
+          </p>
+
+          <h2>What I Built</h2>
+          <ul class="feature-list">
+            <li>Action Queue for reorder, overstock, and stock-risk recommendations.</li>
+            <li>Scenario Lab for comparing price, demand, supplier delay, and promotion assumptions.</li>
+            <li>Product Directory and Inventory Hub for SKU-level context.</li>
+            <li>Data Control flow for CSV/XLSX import, validation, dataset status, and restore behavior.</li>
+            <li>Draft Purchase Order workflow focused on exportable decisions, not ERP replacement.</li>
+          </ul>
+
+          <h2>Architecture / Workflow</h2>
+          <ol class="workflow-list">
+            <li>Import sales, product, inventory, and supplier data.</li>
+            <li>Validate dataset shape and normalize operational fields.</li>
+            <li>Generate demand forecasts and scenario deltas.</li>
+            <li>Rank recommendations by stockout risk, reorder timing, and business impact.</li>
+            <li>Create a draft order or keep the action in review.</li>
+          </ol>
+
+          <h2>Constraints and Decisions</h2>
+          <p>
+            The first version focuses on decision support instead of replacing a full ERP. That keeps the scope realistic while still showing the core value: sales data becomes a structured action queue.
+          </p>
+
+          <h2>Links</h2>
+          <p><a href="https://github.com/RoninXDark/demandpilot" target="_blank" rel="noreferrer">View DemandPilot on GitHub</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Stanislav Mykhailytskyi. Python Data Automation & AI Developer.</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
