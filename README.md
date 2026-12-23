@@ -1,46 +1,24 @@
-# Stanislav Mykhailytskyi Portfolio
+# Stanislav Mykhailytskyi
 
-Static GitHub Pages portfolio for a Python Data Automation and AI Developer.
+[Live portfolio](https://roninxdark.github.io/portfolio/) · [GitHub](https://github.com/RoninXDark) · [LinkedIn](https://www.linkedin.com/in/stanislav-mykhailytskyi-aa9247410/)
 
-Live site: https://roninxdark.github.io/portfolio/
+My personal portfolio for computer vision, machine learning and Python software. The five case studies cover vehicle segmentation, model evaluation, demand forecasting, financial reporting and a Telegram digest.
 
-## Positioning
+[![Preview of the interactive image comparison](assets/preview.png)](https://roninxdark.github.io/portfolio/)
 
-I build Python systems that turn messy business data into useful decisions.
+## Local preview
 
-The website is structured as a calm technical case-study portfolio for clients,
-recruiters, and technical reviewers. It focuses on three flagship projects first:
+Run `python -m http.server 8000 --bind 127.0.0.1` in the repository root, then open [localhost](http://127.0.0.1:8000/). GitHub Pages serves the root of the main branch. The site uses HTML, CSS and vanilla JavaScript with local fonts and images.
 
-- DemandPilot - AI-powered inventory control and operations workflow.
-- MBS Analytics & Reporting Tool - Python desktop and CLI tool for MBS analytics.
-- Ukrainian AI News Telegram Bot - scheduled LLM news automation pipeline.
+## Interaction
 
-Smaller projects are grouped into an experiments and labs section instead of
-being presented with the same weight as the main case studies.
+The opening illustration compares a grayscale source with a Sobel filter calculated in the browser. Drag the divider or focus it and use the arrow keys. The short animation can be replayed. Reduced motion disables automatic movement. The image, case studies, credentials and contact links are available without JavaScript.
 
-## Structure
+## Visual sources
 
-```text
-portfolio/
-|-- index.html
-|-- styles.css
-|-- script.js
-|-- projects/
-|   |-- demandpilot.html
-|   |-- mbs-analytics.html
-|   `-- ai-news-bot.html
-|-- assets/
-|-- robots.txt
-|-- sitemap.xml
-`-- favicon.svg
-```
-
-## Tech
-
-- Semantic HTML
-- Responsive CSS
-- Vanilla JavaScript
-- GitHub Pages deployment from `main` branch, repository root
-
-No React, Vite, Tailwind, npm build tooling, or external UI dependencies are
-required.
+- The sports car is an AI-generated illustration for the interactive filter. It is separate from the YOLO training data and predictions.
+- The vehicle graphic uses my [manual CVAT polygons from image 14](https://github.com/RoninXDark/caa-yolo-segmentation-poc/blob/main/source/instances_default.json). The [validation comparison](https://github.com/RoninXDark/caa-yolo-segmentation-poc#visual-results) is in the project repository.
+- The SVM figure uses the held-out synthetic readings and fitted decision function from [study 11](https://github.com/RoninXDark/Machine-Learning-Portfolio/tree/main/projects/11-support-vector-machines).
+- [DemandPilot](https://github.com/RoninXDark/demandpilot) and [Aiko](https://github.com/RoninXDark/Aiko) screenshots come from the public project repositories. Aiko is a team project by 02_Dream_Team.
+- IBM SkillsBuild badge images link to their individual records on [Credly](https://www.credly.com/users/stanislav-mykhailytskyi/badges). The badges belong to their respective issuers.
+- [Instrument Sans](assets/fonts/Instrument-Sans-OFL.txt) and [IBM Plex Mono](assets/fonts/IBM-Plex-Mono-OFL.txt) are distributed under the SIL Open Font License. The site uses Latin WOFF2 files from Fontsource.

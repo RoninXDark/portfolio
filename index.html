@@ -1,474 +1,211 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stanislav Mykhailytskyi | Python Data Automation & AI Developer</title>
-  <meta name="description" content="Portfolio of Stanislav Mykhailytskyi, a Python Data Automation and AI Developer building reporting tools, Excel/CSV workflows, API integrations, LLM automation, and business decision systems.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stanislav Mykhailytskyi — Python, Machine Learning &amp; Computer Vision</title>
+  <meta name="description" content="Python developer in Lublin, Poland. Explore my vehicle segmentation work, PyTorch experiments, 14 machine learning studies and forecasting tools.">
   <link rel="canonical" href="https://roninxdark.github.io/portfolio/">
+  <meta property="og:title" content="Stanislav Mykhailytskyi — Python, Machine Learning &amp; Computer Vision">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Stanislav Mykhailytskyi | Python Data Automation & AI Developer">
-  <meta property="og:description" content="Python systems that turn messy business data into useful decisions. Selected work in inventory control, financial analytics, and LLM automation.">
+  <meta property="og:description" content="Python developer in Lublin, Poland. Explore my vehicle segmentation work, PyTorch experiments, 14 machine learning studies and forecasting tools.">
   <meta property="og:url" content="https://roninxdark.github.io/portfolio/">
-  <meta property="og:site_name" content="Stanislav Mykhailytskyi Portfolio">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Stanislav Mykhailytskyi | Python Data Automation & AI Developer">
-  <meta name="twitter:description" content="Python automation, reporting tools, API workflows, and practical AI systems for business operations.">
-  <meta name="theme-color" content="#215C5B">
+  <meta property="og:image" content="https://roninxdark.github.io/portfolio/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f8f8f5">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://roninxdark.github.io/portfolio/#person",
-        "name": "Stanislav Mykhailytskyi",
-        "jobTitle": "Python Data Automation & AI Developer",
-        "url": "https://roninxdark.github.io/portfolio/",
-        "email": "mailto:stanislavmihajlickij@gmail.com",
-        "sameAs": [
-          "https://github.com/RoninXDark",
-          "https://www.upwork.com/freelancers/~01a8f8f46065f65706",
-          "https://www.credly.com/users/stanislav-mykhailytskyi/badges#credly"
-        ],
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Lublin University of Technology"
-        },
-        "knowsAbout": [
-          "Python automation",
-          "Excel and CSV data processing",
-          "Business reporting",
-          "API integrations",
-          "LLM workflows",
-          "RAG prototypes",
-          "Computer vision"
-        ]
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://roninxdark.github.io/portfolio/#website",
-        "name": "Stanislav Mykhailytskyi Portfolio",
-        "url": "https://roninxdark.github.io/portfolio/",
-        "publisher": {
-          "@id": "https://roninxdark.github.io/portfolio/#person"
-        }
-      },
-      {
-        "@type": "ProfilePage",
-        "@id": "https://roninxdark.github.io/portfolio/#profile",
-        "url": "https://roninxdark.github.io/portfolio/",
-        "mainEntity": {
-          "@id": "https://roninxdark.github.io/portfolio/#person"
-        }
-      },
-      {
-        "@type": "ItemList",
-        "@id": "https://roninxdark.github.io/portfolio/#selected-work",
-        "name": "Selected portfolio projects",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "DemandPilot",
-            "url": "https://roninxdark.github.io/portfolio/projects/demandpilot.html"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "MBS Analytics & Reporting Tool",
-            "url": "https://roninxdark.github.io/portfolio/projects/mbs-analytics.html"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Ukrainian AI News Telegram Bot",
-            "url": "https://roninxdark.github.io/portfolio/projects/ai-news-bot.html"
-          }
-        ]
+    "@type": "ProfilePage",
+    "url": "https://roninxdark.github.io/portfolio/",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Stanislav Mykhailytskyi",
+      "url": "https://roninxdark.github.io/portfolio/",
+      "jobTitle": "Python Developer",
+      "email": "mailto:stanislavmihajlickij@gmail.com",
+      "sameAs": [
+        "https://github.com/RoninXDark",
+        "https://www.linkedin.com/in/stanislav-mykhailytskyi-aa9247410/",
+        "https://www.credly.com/users/stanislav-mykhailytskyi/badges",
+        "https://www.upwork.com/freelancers/~01a8f8f46065f65706"
+      ],
+      "knowsAbout": [
+        "Computer vision",
+        "Machine learning",
+        "Python"
+      ],
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Lublin University of Technology"
       }
-    ]
+    }
   }
   </script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <nav class="nav" aria-label="Primary navigation">
-      <a class="brand" href="./" aria-label="Stanislav Mykhailytskyi portfolio home">
-        <span class="brand-mark">SM</span>
-        <span class="brand-text">Stanislav Mykhailytskyi</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <div class="nav-links" data-nav-links>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="#top" aria-label="Stanislav Mykhailytskyi home"><img src="favicon.svg" alt="" width="34" height="34">SM</a>
+      <div id="menu">
         <a href="#work">Work</a>
         <a href="#about">About</a>
-        <a href="#stack">Stack</a>
-        <a href="#proof">Proof</a>
-        <a href="#contact">Contact</a>
-        <a class="nav-cta" href="https://www.upwork.com/freelancers/~01a8f8f46065f65706" target="_blank" rel="noreferrer">Hire on Upwork</a>
+        <a href="#proof">Credentials</a>
       </div>
+      <div class="social">
+        <a href="https://github.com/RoninXDark" aria-label="GitHub"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56l-.02-2.15c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.05-.72.08-.7.08-.7 1.16.09 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.3 1.19-3.1-.12-.3-.51-1.47.12-3.06 0 0 .97-.31 3.17 1.19a11 11 0 0 1 5.77 0c2.2-1.5 3.17-1.19 3.17-1.19.63 1.59.24 2.76.12 3.06.74.8 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14l-.02 3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></svg></a>
+        <a href="https://www.linkedin.com/in/stanislav-mykhailytskyi-aa9247410/" aria-label="LinkedIn"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M3.5 1.5h17a2 2 0 0 1 2 2v17a2 2 0 0 1-2 2h-17a2 2 0 0 1-2-2v-17a2 2 0 0 1 2-2ZM5 9v10h3V9H5Zm1.5-5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6Zm4 5v10h3v-5c0-2.6 3.2-2.9 3.2-.1V19h3v-5.9c0-4.8-4.2-5.1-6.2-2.9V9h-3Z"/></svg></a>
+      </div>
+      <a href="#contact" class="contact-link">Get in touch <span class="arrow" aria-hidden="true">↗</span></a>
+      <button id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu" hidden><span></span><span></span></button>
     </nav>
   </header>
-
-  <main id="main">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Python Automation - Data Products - AI Workflows</p>
-          <h1>Python systems for messy business workflows.</h1>
-          <p class="hero-lede">
-            I build practical tools that turn spreadsheets, APIs, and operational data into reports, decisions, and repeatable workflows.
-          </p>
-          <p class="hero-support">
-            I automate reporting, process Excel and CSV data, build API and LLM workflows, and create practical tools for business operations.
-          </p>
-          <div class="button-row">
-            <a class="btn btn-primary" href="#work">Explore selected work</a>
-            <a class="btn" href="https://www.upwork.com/freelancers/~01a8f8f46065f65706" target="_blank" rel="noreferrer">Hire on Upwork</a>
-          </div>
-          <p class="proof-line">Top Rated on Upwork - 100% Job Success - 6 completed contracts</p>
-        </div>
-
-        <div class="hero-system reveal" aria-label="Data workflow illustration">
-          <div class="system-column">
-            <span class="system-label">Input</span>
-            <strong>Excel exports</strong>
-            <strong>CSV datasets</strong>
-            <strong>APIs & feeds</strong>
-          </div>
-          <div class="system-arrow" aria-hidden="true"></div>
-          <div class="system-column system-core">
-            <span class="system-label">Python processing</span>
-            <strong>Normalize</strong>
-            <strong>Score</strong>
-            <strong>Summarize</strong>
-          </div>
-          <div class="system-arrow" aria-hidden="true"></div>
-          <div class="system-column">
-            <span class="system-label">Output</span>
-            <strong>Reports</strong>
-            <strong>Actions</strong>
-            <strong>Decisions</strong>
-          </div>
+  <main id="main" class="wrap">
+    <section class="hero" aria-label="Introduction">
+      <div class="intro">
+        <div class="location mono"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></g></svg> Lublin, Poland</div>
+        <h1>Stanislav<br>Mykhailytskyi<span class="accent">.</span></h1>
+        <p class="role">Machine Learning <span>/</span> Computer Vision</p>
+        <p class="bio">I build datasets, train models and write Python tools for image segmentation and demand forecasting.</p>
+        <div class="actions">
+          <a class="button" href="#work">View work <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.8" fill="none" d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+          <a class="download" href="assets/Stanislav_Mykhailytskyi_CV.pdf" download>Download CV <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.8" fill="none" d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
         </div>
       </div>
-    </section>
-
-    <section class="section" id="work" aria-labelledby="work-title">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-kicker">Selected work</p>
-          <h2 id="work-title">Three systems that show how I build.</h2>
-          <p>
-            These are the main projects I want clients and recruiters to read first: one operations product, one financial analytics desktop tool, and one scheduled LLM automation pipeline.
-          </p>
+      <figure class="demo">
+        <div class="machine">
+          <div class="media">
+            <img id="source" width="1774" height="887" src="assets/coupe.webp" fetchpriority="high" alt="Illustration of a silver sports car used to demonstrate an edge filter">
+            <canvas id="edges" aria-hidden="true" hidden></canvas>
+            <div class="bounds" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <div class="scan" hidden aria-hidden="true"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" fill="none" d="m9 7-5 5 5 5m6-10 5 5-5 5"/></svg></span></div>
+            <input type="range" id="split" min="0" max="100" value="61" aria-label="Compare original and Sobel edges" aria-describedby="demo-title" hidden>
+          </div>
         </div>
-
-        <article class="case case-featured reveal">
-          <div class="case-visual demand-visual" aria-label="DemandPilot workflow diagram">
-            <div class="visual-header">
-              <span>DemandPilot</span>
-              <span>Inventory Control Tower</span>
-            </div>
-            <div class="pipeline-row">
-              <div>Sales history</div>
-              <div>Forecasts</div>
-              <div>Scenarios</div>
-              <div>Draft PO</div>
-            </div>
-            <div class="action-panel">
-              <span>Action Queue</span>
-              <strong>Reorder critical SKUs before stockout risk</strong>
-              <p>Prioritized by demand, stock level, lead time, and supplier readiness.</p>
-            </div>
-          </div>
-          <div class="case-copy">
-            <p class="case-type">AI-powered inventory control / operations product</p>
-            <h3>DemandPilot</h3>
-            <p>
-              An inventory control system that turns sales history into forecasts, scenarios, supplier readiness signals, and draft purchase orders.
-            </p>
-            <dl class="case-facts">
-              <div>
-                <dt>Problem</dt>
-                <dd>Inventory decisions often sit across spreadsheets, gut feeling, and delayed supplier context.</dd>
-              </div>
-              <div>
-                <dt>What I built</dt>
-                <dd>A control-tower style app with action queue, scenario lab, data import flow, supplier network, and Draft PO workflow.</dd>
-              </div>
-              <div>
-                <dt>Workflow</dt>
-                <dd>Sales data -> forecasting -> scenario comparison -> recommended action -> exportable draft order.</dd>
-              </div>
-            </dl>
-            <p class="stack-line">Python, FastAPI, pandas, React, TypeScript, Recharts, Docker</p>
-            <div class="card-actions">
-              <a class="btn btn-small btn-primary" href="projects/demandpilot.html">Read case study</a>
-              <a class="btn btn-small" href="https://github.com/RoninXDark/demandpilot" target="_blank" rel="noreferrer">GitHub repo</a>
-            </div>
-          </div>
+        <figcaption id="demo-title" class="mono"><span>Illustration</span><button id="replay" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.8" fill="none" d="M4 4v6h6M4.4 10a8 8 0 1 1 .5 6"/></svg> Replay</button></figcaption>
+      </figure>
+    </section>
+    <section class="zone" id="work" aria-labelledby="projects">
+      <div class="heading">
+        <h2 id="projects">Selected work</h2>
+        <a class="text-link" href="https://github.com/RoninXDark?tab=repositories">All repositories <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <div class="gallery">
+        <article class="project">
+          <a href="projects/vision.html">
+            <div class="cover vehicle"><img src="assets/vehicle.svg" alt="Manual polygon masks of a car, an open door and a defect" width="800" height="440" loading="lazy"></div>
+            <span class="mono"><b>01</b> &nbsp;/&nbsp; Computer vision</span>
+            <h3>Vehicle segmentation <span class="arrow" aria-hidden="true">↗</span></h3>
+            <p>I drew 112 masks in CVAT, converted the COCO labels and trained YOLOv8 on a small set of vehicle images.</p>
+            <span class="sr">Read case study</span>
+          </a>
         </article>
-
-        <article class="case case-split reveal">
-          <div class="case-copy">
-            <p class="case-type">Financial analytics / desktop application</p>
-            <h3>MBS Analytics & Reporting Tool</h3>
-            <p>
-              A Python desktop application that turns Bloomberg-style MBS exports into charts, financial metrics, ranking workflows, and analyst-ready reports.
-            </p>
-            <dl class="case-facts">
-              <div>
-                <dt>Problem</dt>
-                <dd>Mortgage analysts need repeatable charting and rich/cheap review from messy fixed-income workbooks.</dd>
-              </div>
-              <div>
-                <dt>What I built</dt>
-                <dd>Excel/CSV ingestion, MBS price parsing, normalized datasets, charts, scoring, and report package generation.</dd>
-              </div>
-              <div>
-                <dt>Workflow</dt>
-                <dd>Bloomberg-style export -> cleaning -> metrics -> charts -> BUY/SELL review workbook.</dd>
-              </div>
-            </dl>
-            <p class="stack-line">Python, pandas, Tkinter, matplotlib, openpyxl, pytest</p>
-            <div class="card-actions">
-              <a class="btn btn-small btn-primary" href="projects/mbs-analytics.html">Read case study</a>
-              <a class="btn btn-small" href="https://github.com/RoninXDark/MBS-Analytics-Tool" target="_blank" rel="noreferrer">GitHub repo</a>
-            </div>
-          </div>
-          <div class="case-visual mbs-visual" aria-label="MBS analytics workflow diagram">
-            <div class="table-sketch">
-              <span>Bloomberg export</span>
-              <span>Date headers</span>
-              <span>Price 32nds</span>
-              <span>Payup</span>
-              <span>Residuals</span>
-              <span>Rank</span>
-            </div>
-            <div class="chart-sketch">
-              <i style="height: 36%"></i>
-              <i style="height: 58%"></i>
-              <i style="height: 44%"></i>
-              <i style="height: 72%"></i>
-              <i style="height: 63%"></i>
-            </div>
-          </div>
+        <article class="project">
+          <a href="projects/machine-learning.html">
+            <div class="cover svm"><img src="assets/svm.svg" alt="A curved decision boundary separating two classes of synthetic optical readings" width="800" height="440" loading="lazy"></div>
+            <span class="mono"><b>02</b> &nbsp;/&nbsp; Machine learning</span>
+            <h3>14 machine learning studies <span class="arrow" aria-hidden="true">↗</span></h3>
+            <p>What changes when a model gets more complex? I tested that question with reproducible Python experiments on synthetic data.</p>
+            <span class="sr">Explore the studies</span>
+          </a>
         </article>
-
-        <article class="case case-split case-bot reveal">
-          <div class="case-visual bot-visual" aria-label="AI news bot automation diagram">
-            <div class="bot-step">News feeds</div>
-            <div class="bot-step">Deduplicate</div>
-            <div class="bot-step">Groq summary</div>
-            <div class="bot-step">Telegram digest</div>
-            <div class="schedule-note">Runs on GitHub Actions with secrets stored outside the repository.</div>
-          </div>
-          <div class="case-copy">
-            <p class="case-type">Automation / LLM / Telegram</p>
-            <h3>Ukrainian AI News Telegram Bot</h3>
-            <p>
-              A scheduled news automation pipeline that collects AI news, summarizes it in Ukrainian with Groq, prevents duplicates, and delivers a morning Telegram digest.
-            </p>
-            <dl class="case-facts">
-              <div>
-                <dt>Problem</dt>
-                <dd>Daily AI news monitoring is repetitive and easy to forget.</dd>
-              </div>
-              <div>
-                <dt>What I built</dt>
-                <dd>A GitHub Actions workflow that runs the bot, calls the LLM API, and sends a Telegram message.</dd>
-              </div>
-              <div>
-                <dt>Workflow</dt>
-                <dd>Sources -> filtered articles -> Ukrainian summaries -> Telegram delivery.</dd>
-              </div>
-            </dl>
-            <p class="stack-line">Python, Groq API, Telegram Bot API, GitHub Actions, feed parsing</p>
-            <div class="card-actions">
-              <a class="btn btn-small btn-primary" href="projects/ai-news-bot.html">Read case study</a>
-              <a class="btn btn-small" href="https://github.com/RoninXDark/ukrainian-ai-news-telegram-bot" target="_blank" rel="noreferrer">GitHub repo</a>
-            </div>
-          </div>
+        <article class="project">
+          <a href="projects/demandpilot.html">
+            <div class="cover demand"><img src="assets/demand.png" alt="DemandPilot inventory planning dashboard" width="800" height="440" loading="lazy"></div>
+            <span class="mono"><b>03</b> &nbsp;/&nbsp; Forecasting</span>
+            <h3>DemandPilot <span class="arrow" aria-hidden="true">↗</span></h3>
+            <p>I compared three forecasting baselines on held-out sales, then built an interface where planners can explore stock risks and draft an order.</p>
+            <span class="sr">Read case study</span>
+          </a>
+        </article>
+        <article class="project">
+          <a href="https://github.com/RoninXDark/Aiko">
+            <div class="cover aiko"><img src="assets/aiko.png" alt="Aiko character and conversation on a Windows desktop" width="800" height="440" loading="lazy"></div>
+            <span class="mono"><b>04</b> &nbsp;/&nbsp; Python application</span>
+            <h3>Aiko <span class="arrow" aria-hidden="true">↗</span></h3>
+            <p>A desktop companion built with my team, 02_Dream_Team. A local model handles conversation while Python manages timers, notes and reminders.</p>
+            <span class="sr">View on GitHub</span>
+          </a>
         </article>
       </div>
-    </section>
-
-    <section class="section section-muted" id="labs" aria-labelledby="labs-title">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-kicker">Experiments and labs</p>
-          <h2 id="labs-title">Smaller projects that support the same skill set.</h2>
-          <p>Compact technical work around analytics, computer vision, RAG, business analysis, and Telegram automation.</p>
-        </div>
-        <div class="lab-list">
-          <article>
-            <span>Business analytics</span>
-            <h3>Sales Analysis AI</h3>
-            <p>Interactive sales analytics dashboard with KPI tracking, anomaly detection, forecasting, and automated reports.</p>
-            <p class="stack-line">Python, pandas, Streamlit, forecasting</p>
-            <a href="https://github.com/RoninXDark/Sales-Analysis-AI" target="_blank" rel="noreferrer">View GitHub repo</a>
-          </article>
-          <article>
-            <span>Computer vision</span>
-            <h3>CAA YOLOv8 Segmentation POC</h3>
-            <p>YOLOv8 segmentation proof of concept using manually annotated CVAT masks on a small custom dataset.</p>
-            <p class="stack-line">Python, YOLOv8, Ultralytics, CVAT</p>
-            <a href="https://github.com/RoninXDark/caa-yolo-segmentation-poc" target="_blank" rel="noreferrer">View GitHub repo</a>
-          </article>
-          <article>
-            <span>RAG and agents</span>
-            <h3>IBM GenAI RAG & Agent Labs</h3>
-            <p>Portfolio-ready labs covering RAG, ReAct tool agents, and multimodal document analysis.</p>
-            <p class="stack-line">Python, LangChain, LlamaIndex, Chroma, IBM Granite</p>
-            <a href="https://github.com/RoninXDark/ibm-genai-rag-agents-labs" target="_blank" rel="noreferrer">View GitHub repo</a>
-          </article>
-          <article>
-            <span>AI business assistant</span>
-            <h3>InsightPilot AI</h3>
-            <p>Business problem and sales CSV analyzer combining deterministic processing with Gemini-powered recommendations.</p>
-            <p class="stack-line">Python, Gemini API, Streamlit, pandas</p>
-            <a href="https://github.com/RoninXDark/InsightPilot-AI" target="_blank" rel="noreferrer">View GitHub repo</a>
-          </article>
-          <article>
-            <span>Telegram bot</span>
-            <h3>Crypto Price Tracker</h3>
-            <p>Asynchronous Telegram bot for live CoinGecko prices with secure environment config, validation, tests, and CI.</p>
-            <p class="stack-line">Python, aiogram, CoinGecko API, pytest</p>
-            <a href="https://github.com/RoninXDark/CryptoPriceTracker-Bot" target="_blank" rel="noreferrer">View GitHub repo</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="container about-grid">
+      <div class="archive">
+        <h3>More projects</h3>
         <div>
-          <p class="section-kicker">About</p>
-          <h2 id="about-title">I focus on systems where Python replaces repetitive manual work.</h2>
-        </div>
-        <div class="about-copy">
-          <p>
-            I work on Excel processing, reporting, data validation, business analytics, API integrations, Telegram automation, and AI-assisted workflows.
-          </p>
-          <p>
-            My strongest projects are built around clear operational paths: input data, processing logic, quality checks, user-facing output, and documentation that explains how the system works.
-          </p>
-          <div class="education-note">
-            <span>Education</span>
-            <strong>Lublin University of Technology</strong>
-            <p>Bachelor's Degree in Artificial Intelligence in Business, 2024-2028.</p>
-          </div>
+          <a class="row" href="projects/mbs-analytics.html">MBS Analytics<small>Financial reporting</small><span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="row" href="projects/ai-news-bot.html">Ukrainian news bot<small>Telegram automation</small><span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="row" href="https://github.com/RoninXDark/ibm-genai-rag-agents-labs">RAG &amp; agent labs<small>Document retrieval</small><span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="row" href="https://github.com/RoninXDark/Sales-Analysis-AI">Sales analytics<small>Streamlit dashboard</small><span class="arrow" aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
-
-    <section class="section section-muted" id="stack" aria-labelledby="stack-title">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-kicker">Stack</p>
-          <h2 id="stack-title">Tools grouped by the work they support.</h2>
-        </div>
-        <div class="stack-grid">
-          <article>
-            <h3>Python & Automation</h3>
-            <p>Python, OOP, CLI tools, scheduled workflows, Tkinter desktop apps, Git, pytest.</p>
-          </article>
-          <article>
-            <h3>Data & Reporting</h3>
-            <p>pandas, NumPy, openpyxl, Excel/CSV processing, data cleaning, charts, report generation.</p>
-          </article>
-          <article>
-            <h3>APIs & AI Workflows</h3>
-            <p>FastAPI, REST APIs, Telegram Bot API, Groq, Gemini, LLM prompts, RAG prototypes.</p>
-          </article>
-          <article>
-            <h3>ML & Computer Vision</h3>
-            <p>scikit-learn, forecasting baselines, YOLOv8, CVAT annotations, segmentation datasets.</p>
-          </article>
-        </div>
+    <section id="about" class="zone split" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div>
+        <p class="large">I study Artificial Intelligence in Business at Lublin University of Technology. I’m interested in how a model behaves on data it hasn’t seen.</p>
+        <p>For a guitar classification project, I recorded 14 videos and extracted 336 frames. I kept each recording in a single split so the model couldn’t see nearly identical frames during training and testing.</p>
+        <p>I also build Python tools for clients. One of them takes Excel files covering more than 800 mortgage-backed securities and produces charts and reports for analysts.</p>
+        <dl id="stack">
+          <div><dt>Vision</dt><dd>OpenCV, TorchVision, YOLOv8, CVAT</dd></div>
+          <div><dt>Modeling</dt><dd>PyTorch, scikit-learn, TensorFlow, NumPy</dd></div>
+          <div><dt>Software</dt><dd>Python, pandas, FastAPI, PySide6, Docker, pytest</dd></div>
+        </dl>
       </div>
     </section>
-
-    <section class="section proof-section" id="proof" aria-labelledby="proof-title">
-      <div class="container proof-layout">
-        <div>
-          <p class="section-kicker">Proof</p>
-          <h2 id="proof-title">Freelance history and public work.</h2>
-          <p>
-            Project details are shown without exposing confidential client data. Public repositories are linked where the code can be reviewed.
-          </p>
-          <div class="proof-links">
-            <a href="https://www.upwork.com/freelancers/~01a8f8f46065f65706" target="_blank" rel="noreferrer">Upwork profile</a>
-            <a href="https://github.com/RoninXDark" target="_blank" rel="noreferrer">GitHub profile</a>
-            <a href="https://www.credly.com/users/stanislav-mykhailytskyi/badges#credly" target="_blank" rel="noreferrer">Credly profile</a>
-            <a href="assets/Stanislav_Mykhailytskyi_CV.pdf" download>Download CV</a>
-          </div>
-        </div>
-        <div class="quote-list">
-          <blockquote>
-            <p>"Stanislav is responsive, smart, creative and studious! This kid is a STAR!"</p>
-            <cite>Upwork client feedback, charting package work</cite>
-          </blockquote>
-          <blockquote>
-            <p>"I would have given 10/5 stars if it was possible. We worked over 3 months together."</p>
-            <cite>Upwork client feedback, full-stack platform work</cite>
-          </blockquote>
-          <blockquote>
-            <p>"Communicative, reliable, and delivered quality work."</p>
-            <cite>Upwork client feedback</cite>
-          </blockquote>
-        </div>
+    <section id="proof" class="zone split" aria-labelledby="credentials">
+      <div>
+        <h2 id="credentials">Credentials</h2>
+        <p>IBM SkillsBuild and university training</p>
+        <a class="text-link" href="https://www.credly.com/users/stanislav-mykhailytskyi/badges">All Credly badges <span class="arrow" aria-hidden="true">↗</span></a>
       </div>
-    </section>
-
-    <section class="section credentials-section" aria-labelledby="credentials-title">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-kicker">Credentials</p>
-          <h2 id="credentials-title">IBM SkillsBuild and applied GenAI learning.</h2>
+      <div class="badges">
+        <div class="award">
+          <span class="mono">Nov 2026</span>
+          <h3>Student Subject Matter Expert in Generative AI</h3>
+          <p>IBM SkillsBuild for Academia and Lublin University of Technology</p>
         </div>
-        <div class="credential-strip">
-          <img src="assets/ibm-rag.png" alt="IBM SkillsBuild RAG credential sticker" loading="lazy">
-          <img src="assets/ibm-granite-classification.png" alt="IBM Granite classification credential sticker" loading="lazy">
-          <img src="assets/ibm-summarizing.png" alt="IBM Granite summarizing credential sticker" loading="lazy">
-          <img src="assets/ibm-ethical-ai.png" alt="IBM ethical AI credential sticker" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-      <div class="container contact-panel">
-        <div>
-          <p class="section-kicker">Contact</p>
-          <h2 id="contact-title">Have a repetitive workflow that should not be manual?</h2>
-          <p>
-            I am available for Python automation, reporting tools, data processing, API integrations, dashboards, and practical AI workflows.
-          </p>
-        </div>
-        <div class="contact-actions">
-          <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01a8f8f46065f65706" target="_blank" rel="noreferrer">Hire on Upwork</a>
-          <a class="btn" href="mailto:stanislavmihajlickij@gmail.com">Email me</a>
-          <a class="btn" href="https://github.com/RoninXDark" target="_blank" rel="noreferrer">GitHub</a>
-        </div>
+        <a class="row" href="https://www.credly.com/badges/f48a19ff-3eca-4752-9c7f-079d355a7e30/public_url">
+          <img src="assets/badges/granite.png" alt="" width="58" height="58" loading="lazy">
+          <span>Data Classification and Summarization Using IBM Granite</span><small>May 2026</small><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="row" href="https://www.credly.com/badges/ef9d6f07-6f7c-4bb3-997f-702019afd881/public_url">
+          <img src="assets/badges/generative.png" alt="" width="58" height="58" loading="lazy">
+          <span>Generative AI in Action</span><small>Apr 2026</small><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="row" href="https://www.credly.com/badges/4c8987f1-1736-408f-b179-a72a6ae59791/public_url">
+          <img src="assets/badges/trust.png" alt="" width="58" height="58" loading="lazy">
+          <span>Building Trustworthy AI Enterprise Solutions</span><small>Apr 2026</small><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="row" href="https://www.credly.com/badges/71748752-c209-4b9d-ad4c-6f3edc1d58dd/public_url">
+          <img src="assets/badges/algorithms.png" alt="" width="58" height="58" loading="lazy">
+          <span>Building AI Solutions Using Advanced Algorithms and Open Source Frameworks</span><small>Apr 2026</small><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="row" href="assets/ibm-skillsbuild-completion.pdf">Forecast Energy Demand with IBM Granite Time Series<small>Lab · PDF</small><span class="arrow" aria-hidden="true">↗</span></a>
+        <p class="workshop">Via Carpatia workshop · Managing an International Team · Oct 2024</p>
       </div>
     </section>
   </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>&copy; 2026 Stanislav Mykhailytskyi. Python Data Automation & AI Developer.</p>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="closing">
+        <div>
+          <span class="mono">Contact</span>
+          <h2>Get in touch<span class="accent">.</span></h2>
+          <a class="email" href="mailto:stanislavmihajlickij@gmail.com">stanislavmihajlickij@gmail.com <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contacts">
+          <a href="https://github.com/RoninXDark">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/stanislav-mykhailytskyi-aa9247410/">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.upwork.com/freelancers/~01a8f8f46065f65706">Upwork <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="assets/Stanislav_Mykhailytskyi_CV.pdf" download>Download CV <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.8" fill="none" d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+        </div>
+      </div>
+      <div class="bottom"><span>© 2026 Stanislav Mykhailytskyi</span><a href="#top">Back to top ↑</a></div>
     </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>

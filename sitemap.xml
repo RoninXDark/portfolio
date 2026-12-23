@@ -1,23 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://roninxdark.github.io/portfolio/</loc>
-    <lastmod>2026-07-06</lastmod>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://roninxdark.github.io/portfolio/projects/demandpilot.html</loc>
-    <lastmod>2026-07-06</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://roninxdark.github.io/portfolio/projects/mbs-analytics.html</loc>
-    <lastmod>2026-07-06</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://roninxdark.github.io/portfolio/projects/ai-news-bot.html</loc>
-    <lastmod>2026-07-06</lastmod>
-    <priority>0.8</priority>
-  </url>
+  <url><loc>https://roninxdark.github.io/portfolio/</loc></url>
+  <url><loc>https://roninxdark.github.io/portfolio/projects/vision.html</loc></url>
+  <url><loc>https://roninxdark.github.io/portfolio/projects/machine-learning.html</loc></url>
+  <url><loc>https://roninxdark.github.io/portfolio/projects/demandpilot.html</loc></url>
+  <url><loc>https://roninxdark.github.io/portfolio/projects/mbs-analytics.html</loc></url>
+  <url><loc>https://roninxdark.github.io/portfolio/projects/ai-news-bot.html</loc></url>
 </urlset>

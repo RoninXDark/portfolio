@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vehicle segmentation — Stanislav Mykhailytskyi</title>
+  <meta name="description" content="Can a small set of annotated images teach YOLOv8 to distinguish a car, an open door and a defect?">
+  <link rel="canonical" href="https://roninxdark.github.io/portfolio/projects/vision.html">
+  <meta property="og:title" content="Vehicle segmentation — Stanislav Mykhailytskyi">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="Can a small set of annotated images teach YOLOv8 to distinguish a car, an open door and a defect?">
+  <meta property="og:url" content="https://roninxdark.github.io/portfolio/projects/vision.html">
+  <meta property="og:image" content="https://roninxdark.github.io/portfolio/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f8f8f5">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../script.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareSourceCode",
+    "name": "Vehicle segmentation",
+    "description": "Can a small set of annotated images teach YOLOv8 to distinguish a car, an open door and a defect?",
+    "codeRepository": "https://github.com/RoninXDark/caa-yolo-segmentation-poc",
+    "programmingLanguage": "Python",
+    "author": {
+      "@type": "Person",
+      "name": "Stanislav Mykhailytskyi",
+      "url": "https://roninxdark.github.io/portfolio/"
+    }
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="../" aria-label="Stanislav Mykhailytskyi home"><img src="../favicon.svg" alt="" width="34" height="34">SM</a>
+      <div id="menu">
+        <a href="../#work">Work</a>
+        <a href="../#about">About</a>
+        <a href="../#proof">Credentials</a>
+      </div>
+      <div class="social">
+        <a href="https://github.com/RoninXDark" aria-label="GitHub"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56l-.02-2.15c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.05-.72.08-.7.08-.7 1.16.09 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.3 1.19-3.1-.12-.3-.51-1.47.12-3.06 0 0 .97-.31 3.17 1.19a11 11 0 0 1 5.77 0c2.2-1.5 3.17-1.19 3.17-1.19.63 1.59.24 2.76.12 3.06.74.8 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14l-.02 3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></svg></a>
+        <a href="https://www.linkedin.com/in/stanislav-mykhailytskyi-aa9247410/" aria-label="LinkedIn"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M3.5 1.5h17a2 2 0 0 1 2 2v17a2 2 0 0 1-2 2h-17a2 2 0 0 1-2-2v-17a2 2 0 0 1 2-2ZM5 9v10h3V9H5Zm1.5-5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6Zm4 5v10h3v-5c0-2.6 3.2-2.9 3.2-.1V19h3v-5.9c0-4.8-4.2-5.1-6.2-2.9V9h-3Z"/></svg></a>
+      </div>
+      <a href="../#contact" class="contact-link">Get in touch <span class="arrow" aria-hidden="true">↗</span></a>
+      <button id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu" hidden><span></span><span></span></button>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="page-hero">
+      <a class="breadcrumb" href="../#work">← Selected work</a>
+      <p class="section-kicker">Computer vision</p>
+      <h1>Vehicle segmentation</h1>
+      <p>Can a small set of annotated images teach YOLOv8 to distinguish a car, an open door and a defect?</p>
+      <dl class="project-meta">
+        <div><dt>Input</dt><dd>47 images</dd></div>
+        <div><dt>Dataset</dt><dd>112 polygon masks</dd></div>
+        <div><dt>Tools</dt><dd>CVAT, COCO, YOLOv8</dd></div>
+        <div><dt>Source</dt><dd><a href="https://github.com/RoninXDark/caa-yolo-segmentation-poc">GitHub <span class="arrow" aria-hidden="true">↗</span></a></dd></div>
+      </dl>
+    </section>
+    <div class="case-page-grid">
+      <figure>
+        <img src="../assets/vehicle.svg" alt="Vehicle segmentation manual masks" width="800" height="440">
+        <figcaption>Manual annotation for image 14, redrawn from my COCO export. The open door is orange and the defect is yellow.</figcaption>
+      </figure>
+      <article class="page-card">
+        <h2>From polygons to masks</h2>
+        <p>I drew polygons in CVAT across five classes, exported them in COCO format and converted each outline into normalized YOLO coordinates. I used 38 images for training and kept nine for validation.</p>
+        <p>The class counts were uneven. There were 34 open doors and only six examples of the empty scene. A single image could contain multiple objects.</p>
+        <h2>What the run showed</h2>
+        <p>After five CPU training epochs, mask mAP was <strong>0.175 at IoU 0.50</strong> and <strong>0.130 over IoU 0.50–0.95</strong>. The pipeline worked end to end, but the model produced too many false positives to use for inspection.</p>
+        <p>My next experiment would add examples across lighting conditions and camera angles and reserve a larger, independent test set.</p>
+        <p><a href="https://github.com/RoninXDark/caa-yolo-segmentation-poc#visual-results">Compare validation labels and predictions</a> · <a href="https://github.com/RoninXDark/caa-yolo-segmentation-poc/blob/main/reports/results.csv">Training log</a></p>
+        <h2>Other vision experiments</h2>
+        <p>For a four-class guitar dataset, I sampled 336 frames from 14 recordings using OpenCV. A CSV manifest links the frames to their source videos and timestamps. Grouping by recording kept adjacent frames out of different splits.</p>
+        <p>On Fashion-MNIST, I trained seven PyTorch multilayer perceptrons. I selected the configuration by validation loss. Test accuracy rose from 88.09% to 89.56% on 10,000 held-out images.</p>
+      </article>
+    </div>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="closing">
+        <div>
+          <span class="mono">Contact</span>
+          <h2>Get in touch<span class="accent">.</span></h2>
+          <a class="email" href="mailto:stanislavmihajlickij@gmail.com">stanislavmihajlickij@gmail.com <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contacts">
+          <a href="https://github.com/RoninXDark">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/stanislav-mykhailytskyi-aa9247410/">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.upwork.com/freelancers/~01a8f8f46065f65706">Upwork <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="../assets/Stanislav_Mykhailytskyi_CV.pdf" download>Download CV <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.8" fill="none" d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+        </div>
+      </div>
+      <div class="bottom"><span>© 2026 Stanislav Mykhailytskyi</span><a href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
+</body>
+</html>

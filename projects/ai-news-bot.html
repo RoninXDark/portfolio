@@ -1,27 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ukrainian AI News Bot Case Study | Stanislav Mykhailytskyi</title>
-  <meta name="description" content="Ukrainian AI News Telegram Bot case study: scheduled Python pipeline that collects AI news, summarizes it in Ukrainian with Groq, and sends a Telegram digest.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ukrainian news bot — Stanislav Mykhailytskyi</title>
+  <meta name="description" content="A scheduled Python bot that finds technology stories and sends a morning digest in Ukrainian to Telegram.">
   <link rel="canonical" href="https://roninxdark.github.io/portfolio/projects/ai-news-bot.html">
+  <meta property="og:title" content="Ukrainian news bot — Stanislav Mykhailytskyi">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Ukrainian AI News Telegram Bot Case Study">
-  <meta property="og:description" content="Scheduled news automation pipeline using Python, Groq, Telegram Bot API, and GitHub Actions.">
+  <meta property="og:description" content="A scheduled Python bot that finds technology stories and sends a morning digest in Ukrainian to Telegram.">
   <meta property="og:url" content="https://roninxdark.github.io/portfolio/projects/ai-news-bot.html">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://roninxdark.github.io/portfolio/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f8f8f5">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../styles.css">
+  <script defer src="../script.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareSourceCode",
-    "name": "Ukrainian AI News Telegram Bot",
+    "name": "Ukrainian news bot",
+    "description": "A scheduled Python bot that finds technology stories and sends a morning digest in Ukrainian to Telegram.",
     "codeRepository": "https://github.com/RoninXDark/ukrainian-ai-news-telegram-bot",
     "programmingLanguage": "Python",
-    "applicationCategory": "DeveloperApplication",
-    "description": "Ukrainian Telegram bot that collects AI news, summarizes it with Groq, and sends an automated morning digest via GitHub Actions.",
     "author": {
       "@type": "Person",
       "name": "Stanislav Mykhailytskyi",
@@ -30,106 +33,70 @@
   }
   </script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <nav class="nav" aria-label="Primary navigation">
-      <a class="brand" href="../" aria-label="Back to portfolio home">
-        <span class="brand-mark">SM</span>
-        <span class="brand-text">Stanislav Mykhailytskyi</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <div class="nav-links" data-nav-links>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="../" aria-label="Stanislav Mykhailytskyi home"><img src="../favicon.svg" alt="" width="34" height="34">SM</a>
+      <div id="menu">
         <a href="../#work">Work</a>
         <a href="../#about">About</a>
-        <a href="../#stack">Stack</a>
-        <a href="../#proof">Proof</a>
-        <a href="../#contact">Contact</a>
-        <a class="nav-cta" href="https://www.upwork.com/freelancers/~01a8f8f46065f65706" target="_blank" rel="noreferrer">Hire on Upwork</a>
+        <a href="../#proof">Credentials</a>
       </div>
+      <div class="social">
+        <a href="https://github.com/RoninXDark" aria-label="GitHub"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56l-.02-2.15c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.05-.72.08-.7.08-.7 1.16.09 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.3 1.19-3.1-.12-.3-.51-1.47.12-3.06 0 0 .97-.31 3.17 1.19a11 11 0 0 1 5.77 0c2.2-1.5 3.17-1.19 3.17-1.19.63 1.59.24 2.76.12 3.06.74.8 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14l-.02 3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></svg></a>
+        <a href="https://www.linkedin.com/in/stanislav-mykhailytskyi-aa9247410/" aria-label="LinkedIn"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M3.5 1.5h17a2 2 0 0 1 2 2v17a2 2 0 0 1-2 2h-17a2 2 0 0 1-2-2v-17a2 2 0 0 1 2-2ZM5 9v10h3V9H5Zm1.5-5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6Zm4 5v10h3v-5c0-2.6 3.2-2.9 3.2-.1V19h3v-5.9c0-4.8-4.2-5.1-6.2-2.9V9h-3Z"/></svg></a>
+      </div>
+      <a href="../#contact" class="contact-link">Get in touch <span class="arrow" aria-hidden="true">↗</span></a>
+      <button id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu" hidden><span></span><span></span></button>
     </nav>
   </header>
-
-  <main id="main">
+  <main id="main" class="wrap">
     <section class="page-hero">
-      <div class="container">
-        <a class="breadcrumb" href="../#work">Back to selected work</a>
-        <p class="section-kicker">Automation / LLM / Telegram</p>
-        <h1>Ukrainian AI News Telegram Bot</h1>
-        <p>
-          A scheduled news automation pipeline that collects AI news, summarizes it in Ukrainian with Groq, prevents duplicates, and delivers a morning Telegram digest.
-        </p>
-        <dl class="project-meta">
-          <div><dt>Role</dt><dd>Python automation build</dd></div>
-          <div><dt>Users</dt><dd>Personal daily news workflow</dd></div>
-          <div><dt>Stack</dt><dd>Python, Groq, Telegram API</dd></div>
-          <div><dt>Repo</dt><dd><a href="https://github.com/RoninXDark/ukrainian-ai-news-telegram-bot" target="_blank" rel="noreferrer">GitHub</a></dd></div>
-        </dl>
-      </div>
+      <a class="breadcrumb" href="../#work">← Selected work</a>
+      <p class="section-kicker">Python automation</p>
+      <h1>Ukrainian news bot</h1>
+      <p>A scheduled Python bot that finds technology stories and sends a morning digest in Ukrainian to Telegram.</p>
+      <dl class="project-meta">
+        <div><dt>Input</dt><dd>RSS and web search</dd></div>
+        <div><dt>Output</dt><dd>Daily digest</dd></div>
+        <div><dt>Tools</dt><dd>Python, Groq, GitHub Actions</dd></div>
+        <div><dt>Source</dt><dd><a href="https://github.com/RoninXDark/ukrainian-ai-news-telegram-bot">GitHub <span class="arrow" aria-hidden="true">↗</span></a></dd></div>
+      </dl>
     </section>
-
-    <section class="section">
-      <div class="container case-page-grid">
-        <aside class="case-visual bot-visual" aria-label="AI news bot workflow diagram">
-          <div class="bot-step">Collect AI news sources</div>
-          <div class="bot-step">Filter duplicate articles</div>
-          <div class="bot-step">Summarize in Ukrainian with Groq</div>
-          <div class="bot-step">Send Telegram morning digest</div>
-          <div class="schedule-note">API keys and chat IDs are stored as GitHub Actions secrets, not committed to the repository.</div>
-        </aside>
-
-        <article class="page-card">
-          <h2>Context</h2>
-          <p>
-            The goal was to make a small automation system that sends a useful Ukrainian-language AI news digest without needing a local machine to stay online.
-          </p>
-
-          <h2>Problem</h2>
-          <p>
-            Manually checking AI news every morning is repetitive. A simple bot can collect sources, reduce noise, summarize important items, and send the result directly to Telegram.
-          </p>
-
-          <h2>What I Built</h2>
-          <ul class="feature-list">
-            <li>Scheduled GitHub Actions workflow for automatic morning runs.</li>
-            <li>News collection and duplicate prevention logic.</li>
-            <li>Groq-powered Ukrainian summaries with source links.</li>
-            <li>Telegram Bot API delivery with secrets kept outside Git.</li>
-            <li>Manual workflow trigger for testing and recovery.</li>
-          </ul>
-
-          <h2>Architecture / Workflow</h2>
-          <ol class="workflow-list">
-            <li>GitHub Actions starts the daily workflow.</li>
-            <li>Python script collects AI news items from configured sources.</li>
-            <li>Items are filtered and prepared for LLM summarization.</li>
-            <li>Groq returns concise Ukrainian summaries.</li>
-            <li>The bot sends the digest to Telegram.</li>
-          </ol>
-
-          <h2>Constraints and Decisions</h2>
-          <p>
-            The repository is designed to be public, so tokens and chat IDs are managed through GitHub Actions secrets. The implementation prioritizes a reliable scheduled workflow over a complex chat interface.
-          </p>
-
-          <h2>Links</h2>
-          <p><a href="https://github.com/RoninXDark/ukrainian-ai-news-telegram-bot" target="_blank" rel="noreferrer">View Ukrainian AI News Bot on GitHub</a></p>
-        </article>
-      </div>
-    </section>
+    <div class="case-page-grid">
+      <figure>
+        <ol class="pipeline"><li><span>01</span>Collect articles</li><li><span>02</span>Filter previously sent links</li><li><span>03</span>Summarize in Ukrainian</li><li><span>04</span>Send the digest</li></ol>
+        <figcaption>A record of sent links keeps the next scheduled run from repeating the same articles.</figcaption>
+      </figure>
+      <article class="page-card">
+        <h2>Collect and filter</h2>
+        <p>Each run starts with RSS feeds and DuckDuckGo search results. The bot normalizes links, removes duplicates and checks them against a history of previously sent stories.</p>
+        <h2>Summarize and deliver</h2>
+        <p>Python extracts article text with BeautifulSoup and calls Groq for short Ukrainian summaries. The Telegram Bot API delivers the digest. I can switch between a narrow AI feed and a broader technology roundup.</p>
+        <h2>Run unattended</h2>
+        <p>GitHub Actions runs the scheduled workflow and also supports manual runs. API keys stay in environment variables or repository secrets. Runtime history is separate from the published source.</p>
+        <p><a href="https://github.com/RoninXDark/ukrainian-ai-news-telegram-bot#how-it-works">Inspect the workflow</a></p>
+      </article>
+    </div>
   </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>&copy; 2026 Stanislav Mykhailytskyi. Python Data Automation & AI Developer.</p>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="closing">
+        <div>
+          <span class="mono">Contact</span>
+          <h2>Get in touch<span class="accent">.</span></h2>
+          <a class="email" href="mailto:stanislavmihajlickij@gmail.com">stanislavmihajlickij@gmail.com <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contacts">
+          <a href="https://github.com/RoninXDark">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/stanislav-mykhailytskyi-aa9247410/">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.upwork.com/freelancers/~01a8f8f46065f65706">Upwork <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="../assets/Stanislav_Mykhailytskyi_CV.pdf" download>Download CV <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.8" fill="none" d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+        </div>
+      </div>
+      <div class="bottom"><span>© 2026 Stanislav Mykhailytskyi</span><a href="#top">Back to top ↑</a></div>
     </div>
   </footer>
-
-  <script src="../script.js"></script>
 </body>
 </html>
